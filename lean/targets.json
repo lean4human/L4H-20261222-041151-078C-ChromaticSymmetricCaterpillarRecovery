@@ -12,19 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "cd0ab0f6f8034805065c62d9f48148d42dac2d276c3b2a9988525b1b41cc6e3b",
-      "source": {
-        "revision": "a6e7e8bad102837400145cfc7314904385ee7de8",
-        "path": "README.md",
-        "sha256": "9b583a25b28e4150fc30cb9b70f7085a2ffcaeca791b117dd80543232c8bd058",
-        "authors": [
-          "Martin Loebl",
-          "Jean-Sébastien Sereni"
-        ],
-        "locator": "Open Problem Garden 36880, discussion paragraph 3, caterpillar case",
-        "prior_credit": "Martin, Morin and Wagner established a restricted case. Loebl and Sereni later treated all caterpillars."
-      },
       "reading": {
         "en": {
           "statement": "Let T and U be finite trees. If T is a caterpillar and the two trees have equal chromatic symmetric functions, then they are isomorphic. A caterpillar is a tree in which deleting all leaves once leaves a path, a single vertex or no vertices.",
@@ -36,7 +23,44 @@
           "title": "由染色对称函数识别毛毛虫树",
           "value": "这个特例允许不同脊柱顶点有相同的叶子数，也允许脊柱顶点不连叶子。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "Only the first tree must be a caterpillar. The remaining core may be empty or a singleton.",
+        "correspondence": {
+          "conclusion": "Let T and U be finite trees. If T is a caterpillar and the two trees have equal chromatic symmetric functions, then they are isomorphic. A caterpillar is a tree in which deleting all leaves once leaves a path, a single vertex or no vertices.",
+          "correspondence": "A vertex has at most two neighbors of degree at least two. For a tree the nonleaf core, when nonempty, is connected and acyclic. This condition makes the core a path. Leaves automatically meet the bound.",
+          "definitions": "All graphs are finite, simple and undirected. Trees are nonempty, connected, acyclic and unrooted. A proper coloring gives adjacent vertices different labels. For a palette of k labels, a vector of k nonnegative integers specifies the sizes of the color classes in order. Equality of chromatic symmetric functions means equality of the counts for every such vector and every positive k.",
+          "hypotheses": "Only the first tree must be a caterpillar. The remaining core may be empty or a singleton.",
+          "reviewer": "site-review-5M1EvwO9rI7gbObAR7QLYvKNMgzOgmFgGahXI_F5BD0",
+          "scope": "A vertex has at most two neighbors of degree at least two. For a tree the nonleaf core, when nonempty, is connected and acyclic. This condition makes the core a path. Leaves automatically meet the bound.",
+          "source_statement": "Let T and U be finite trees. If T is a caterpillar and the two trees have equal chromatic symmetric functions, then they are isomorphic. A caterpillar is a tree in which deleting all leaves once leaves a path, a single vertex or no vertices."
+        },
+        "dependencies": "Mathlib simple graphs and cardinalities of finite types. Every vertex and palette type is finite.",
+        "domains": "All graphs are finite, simple and undirected. Trees are nonempty, connected, acyclic and unrooted. A proper coloring gives adjacent vertices different labels. For a palette of k labels, a vector of k nonnegative integers specifies the sizes of the color classes in order. Equality of chromatic symmetric functions means equality of the counts for every such vector and every positive k.",
+        "evidence": {
+          "audit_sha256": "4626e09480c7e1f51c931e5cdd366475e52d6015f411be11d3c76f8ffd3c80c8",
+          "owner_pull_request": 1,
+          "proposal_sha256": "7177e6d04d4a45378ec6614c469ab05cbedf94266f77f69e4eaccd8ab7e1317f"
+        },
+        "nonvacuity": "A path on four vertices is a caterpillar.",
+        "preparer": "site-publication-a6e7e8bad102837400145cfc7314904385ee7de8",
+        "reviewer": "site-review-5M1EvwO9rI7gbObAR7QLYvKNMgzOgmFgGahXI_F5BD0",
+        "source_sha256": "9b583a25b28e4150fc30cb9b70f7085a2ffcaeca791b117dd80543232c8bd058",
+        "target_digest": "cd0ab0f6f8034805065c62d9f48148d42dac2d276c3b2a9988525b1b41cc6e3b"
+      },
+      "source": {
+        "authors": [
+          "Martin Loebl",
+          "Jean-Sébastien Sereni"
+        ],
+        "locator": "Open Problem Garden 36880, discussion paragraph 3, caterpillar case",
+        "path": "README.md",
+        "prior_credit": "Martin, Morin and Wagner established a restricted case. Loebl and Sereni later treated all caterpillars.",
+        "revision": "a6e7e8bad102837400145cfc7314904385ee7de8",
+        "sha256": "9b583a25b28e4150fc30cb9b70f7085a2ffcaeca791b117dd80543232c8bd058"
+      },
+      "state": "ready",
+      "target_digest": "cd0ab0f6f8034805065c62d9f48148d42dac2d276c3b2a9988525b1b41cc6e3b"
     }
   }
 }

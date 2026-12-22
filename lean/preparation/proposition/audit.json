@@ -1,0 +1,37 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Stars and paths satisfy it. The seven-vertex spider with three legs of length two fails at its center, which has three neighbors of degree two.",
+      "clause": "core",
+      "conclusion": "This clause only restricts the first tree to caterpillars. The conclusion of the target is carried by the recover clause.",
+      "definitions": "Each vertex has at most two neighbors of degree at least two. For a tree this says the nonleaf vertices induce a path, the usual caterpillar definition.",
+      "dependencies": "It uses Nat.card of the subtype of neighbors and the adjacency relation of Mathlib simple graphs.",
+      "hypotheses": "Both graphs are trees and their coefficient counts agree for every positive palette and vector, as in the main target of the inventory.",
+      "nonvacuity": "Caterpillars exist in every order, for example paths, and so do trees violating the condition from seven vertices on.",
+      "quantifiers": "Universal over the vertices of the first tree only. The second tree is an arbitrary tree, so caterpillars are compared with all trees.",
+      "scope_and_credit": "It covers all caterpillars, including repeated leaf counts and spine vertices without leaves, beyond the special case of Martin, Morin and Wagner.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "For orders below four all trees are caterpillars and unique per order. Equal functions force equal orders, so no size mismatch occurs.",
+      "clause": "recover",
+      "conclusion": "It concludes that the second tree is isomorphic to the caterpillar, the claim that the function distinguishes caterpillars among trees.",
+      "definitions": "Nonempty of the Mathlib isomorphism type means the two trees are isomorphic as unlabeled, unrooted graphs.",
+      "dependencies": "Loebl and Sereni Theorem 2, page 5 of arXiv 1405.4132v4, proved on pages 10 to 15, with Proposition 10 of Martin, Morin and Wagner for recognition.",
+      "hypotheses": "Equal coefficients for all positive palettes and vectors are equal chromatic symmetric functions, the hypothesis of the established case.",
+      "nonvacuity": "Hypotheses hold for every caterpillar paired with itself, so the implication is not vacuous, and its premises are consistent.",
+      "quantifiers": "The conclusion is an existence statement for one graph isomorphism, stated under the universal quantifiers over both trees.",
+      "scope_and_credit": "Credit to Loebl and Sereni for all caterpillars, and to Martin, Morin and Wagner for the restricted case, as the source field says.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "7177e6d04d4a45378ec6614c469ab05cbedf94266f77f69e4eaccd8ab7e1317f",
+  "repository": "lean4human/L4H-20261222-041151-078C-ChromaticSymmetricCaterpillarRecovery",
+  "reviewer_operation": "site-review-5M1EvwO9rI7gbObAR7QLYvKNMgzOgmFgGahXI_F5BD0",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The two clauses cover the caterpillar case of discussion paragraph 3. Core says that the first tree is a caterpillar, through the condition that no vertex has three neighbors of degree at least two, while the hypotheses take an arbitrary second tree with the same chromatic symmetric function, and recover concludes isomorphism. This is the full statement that the function distinguishes every caterpillar from every other tree, with nothing omitted or added.",
+  "source_digest": "9b583a25b28e4150fc30cb9b70f7085a2ffcaeca791b117dd80543232c8bd058",
+  "target_id": "proposition"
+}
