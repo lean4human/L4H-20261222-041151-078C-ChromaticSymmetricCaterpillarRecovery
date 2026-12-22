@@ -9,5 +9,34 @@
   "harness_revision": "1380b21ebd6fb5b4bdfead5e585487f932178f23",
   "repository": "lean4human/L4H-20261222-041151-078C-ChromaticSymmetricCaterpillarRecovery",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "cd0ab0f6f8034805065c62d9f48148d42dac2d276c3b2a9988525b1b41cc6e3b",
+      "source": {
+        "revision": "a6e7e8bad102837400145cfc7314904385ee7de8",
+        "path": "README.md",
+        "sha256": "9b583a25b28e4150fc30cb9b70f7085a2ffcaeca791b117dd80543232c8bd058",
+        "authors": [
+          "Martin Loebl",
+          "Jean-Sébastien Sereni"
+        ],
+        "locator": "Open Problem Garden 36880, discussion paragraph 3, caterpillar case",
+        "prior_credit": "Martin, Morin and Wagner established a restricted case. Loebl and Sereni later treated all caterpillars."
+      },
+      "reading": {
+        "en": {
+          "statement": "Let T and U be finite trees. If T is a caterpillar and the two trees have equal chromatic symmetric functions, then they are isomorphic. A caterpillar is a tree in which deleting all leaves once leaves a path, a single vertex or no vertices.",
+          "title": "Recognizing a caterpillar from its chromatic symmetric function",
+          "value": "This special case allows repeated leaf counts and spine vertices without attached leaves."
+        },
+        "zh": {
+          "statement": "设 T 和 U 为有限树。若 T 是毛毛虫树且两棵树的染色对称函数相同，则它们同构。毛毛虫树指一次删去所有叶子后只剩一条路径、单个顶点或空图的树。",
+          "title": "由染色对称函数识别毛毛虫树",
+          "value": "这个特例允许不同脊柱顶点有相同的叶子数，也允许脊柱顶点不连叶子。"
+        }
+      }
+    }
+  }
 }
